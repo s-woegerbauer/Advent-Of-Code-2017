@@ -63,7 +63,7 @@ func Generate(year, day int) error {
 	if _, err := os.Stat(expectedFile); os.IsNotExist(err) {
 		expectedContent := fmt.Sprintf(`{
   "p1-sample": "",
-  "p2-sample": "",
+  "p2-sample": ""
 }
 `)
 		if err := os.WriteFile(expectedFile, []byte(expectedContent), 0o644); err != nil {
