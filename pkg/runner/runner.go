@@ -69,7 +69,7 @@ func Run(cfg Config) (*Result, error) {
 		}
 		result.Expected = expected
 		if expected != answer {
-			return result, fmt.Errorf("answer mismatch")
+			return result, fmt.Errorf("answer mismatch: got %q, want %q", answer, expected)
 		}
 	}
 
